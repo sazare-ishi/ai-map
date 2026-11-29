@@ -1,0 +1,188 @@
+{
+ "week": "2026-11-30",
+ "period": "2026-11-23〜2026-11-30",
+ "headline": "Geminiの Task 機能(手順をまたぐ作業を任せる機能)が日本でも無料で提供と、公式のリリースノートで確認できました。Androidでの代行操作も、公式のヘルプで日本が対象国に入っていることを確認しました。",
+ "headline_changed": false,
+ "items": [
+  {
+   "id": "tasks-in-gemini",
+   "role": "代わりに動く",
+   "service": "Gemini",
+   "title": "Geminiに、手順をまたぐ作業を任せられる「Task 機能」。日本でも無料で提供と案内(11/17)",
+   "summary": "Gemini 公式のリリースノート(11月17日)によると、Gemini の Task 機能を、米国・インド・カナダ・オーストラリア・日本・韓国で無料で提供します。いくつもの手順がある仕事や、決まった作業を裏で進め、結果がまとまると知らせてくれます。例として、メールとカレンダーをつないだ毎朝のまとめ、旅行の日程づくり、くり返しの調べものが挙げられています。\n公式のヘルプには、メッセージの送信・データの変更・購入・Webフォームの送信などの前に、確認が入る仕組みだと書かれています。条件は18歳以上・個人のGoogleアカウント(仕事用・学校用は不可)などです。\nなお、ヘルプには「Google AI Pro または Ultra の契約」という条件も書かれており、リリースノートの「無料」と食い違っています。無料期間の終わりの日付も書かれていません。使う前に、公式ページで確認してください。",
+   "confidence": "公式ページ",
+   "japan": "リリースノートの日本語版に、提供国として日本が書かれています。Google Pay での購入・電話の代行・メール転送・テキストでの依頼は、米国向け(英語)と書かれています。",
+   "links": [
+    {
+     "label": "Gemini アプリのリリース最新情報と改善点(Gemini 公式)",
+     "url": "https://gemini.google/jp/release-notes/?hl=ja"
+    },
+    {
+     "label": "Manage your tasks and workflows in Gemini Apps(Gemini アプリ ヘルプ・英語)",
+     "url": "https://support.google.com/gemini/answer/17094507?hl=en"
+    }
+   ],
+   "view": "先週の Copilot Cowork と同じく、送信や購入の前に本人の確認が入ると、公式ページに書かれています。違いは入口で、Gemini の Task 機能は日本が提供国に名指しされていますが、Copilot Cowork は日本での提供が確認できていません。"
+  },
+  {
+   "id": "gemini-android-multistep-japan",
+   "role": "代わりに動く",
+   "service": "Gemini",
+   "title": "Androidで、配車や食事の注文などをGeminiが代わりに操作(日本も対象)",
+   "summary": "公式のヘルプによると、Android 版の Gemini アプリが、一部のアプリで、配車・航空券や宿の予約・チケットの購入・食事や日用品の注文などを、画面を操作して代わりに進めます(ベータ版)。対象の国に、インド・日本・韓国・英国・米国が書かれていて、日本語にも一部のアプリで対応すると書かれています。\n条件は、18歳以上・個人のGoogleアカウント・対応する端末(Pixel 10/11 シリーズ、Galaxy S26 シリーズなど)です。メッセージの送信などの前には確認が入り、パスワードや支払い、注文の確定などは、本人が操作します。順番に提供中のため、まだ使えない場合があるとも書かれています。",
+   "confidence": "公式ページ",
+   "japan": "ヘルプに、対象の国として日本、対象の言語として日本語(一部のアプリ)が書かれています。",
+   "links": [
+    {
+     "label": "Ask Gemini to handle your multi-step tasks in select Android apps(Gemini アプリ ヘルプ・英語)",
+     "url": "https://support.google.com/gemini/answer/16940971?hl=en"
+    }
+   ],
+   "view": "支払いや注文の確定は本人の手に戻る作りなので、「どこまで任せて、どこから自分がやるか」が分かりやすい形です。他社の同じような機能とは、比べられるだけの情報が今回はありません。"
+  },
+  {
+   "id": "m365-copilot-release-notes",
+   "role": "整理する",
+   "service": "Microsoft 365 Copilot",
+   "title": "文章で頼むだけで、SharePointのリスト(表)が作れるように",
+   "summary": "Microsoft 365 Copilot に「SharePoint リスト エージェント」が加わりました。作りたい表の内容を文章で伝えると、列の構成などをAIが組み立てて、Microsoft Lists(表で情報を管理する機能)として作ります。",
+   "confidence": "公式ページ",
+   "japan": "ページに日本での提供の記載は見つかりませんでした(英語のページで確認)。",
+   "links": [
+    {
+     "label": "Microsoft 365 Copilot のリリースノート(Microsoft Learn・英語)",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+    }
+   ],
+   "view": "表を作る前の「どんな列が要るか」の設計を、AIに任せられるのが変化です。Microsoft 365 Copilot の機能として載っているので、使えるのはその環境の人です。比べられる他社の情報は、今回は確認できていません。"
+  },
+  {
+   "id": "copilot-cowork-edge",
+   "role": "代わりに動く",
+   "service": "Copilot Cowork(Microsoft 365 Copilot)",
+   "title": "Copilot Cowork が、自分のEdgeでログイン済みのサイトを操作できるように",
+   "summary": "Copilot Cowork(Microsoft 365 Copilot の「代わりに動く」機能)が、ブラウザが必要な作業で、自分のパソコンのMicrosoft Edgeを使えるようになりました。ログイン済みのサイトでも、自分と同じ権限で、ページを開く・情報を集める・フォームに入力する、といった操作をします。作業は別のEdgeタブで進み、会話で様子を見られます。入力や承認が必要なときは、確認が入ります。パスワードやセッションの情報は、自分の端末に残ります。条件として、Edgeのインストールが必要で、Microsoft 365 Copilot の組織(テナント)向けに提供、と書かれています。",
+   "confidence": "公式ページ",
+   "japan": "ページに日本での提供の記載は見つかりませんでした(英語のページで確認)。",
+   "links": [
+    {
+     "label": "Microsoft 365 Copilot のリリースノート(Microsoft Learn・英語)",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+    },
+    {
+     "label": "What's new in Copilot Cowork(Microsoft Learn・英語)",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/whats-new"
+    }
+   ],
+   "view": "ログイン済みのサイトで、フォームの入力まで任せられるのがポイントです。そのぶん、AIは自分と同じ権限で動くので、お金や個人情報にかかわる操作は、承認の画面で自分が見てから進める使い方になります(<a href=\"checklist.html\" style=\"color:#2d5f94;text-decoration:underline;text-underline-offset:2px\">AIと向き合うために</a>)。ブラウザを代わりに操作する機能は、Claude にも公式の案内ページがありますが、比べられるだけの詳しい情報は、今回は確認できていません。"
+  },
+  {
+   "id": "edge-copilot-newtab",
+   "role": "調べる",
+   "service": "Microsoft Edge",
+   "title": "Edgeの新しいタブから、検索もチャットも1つの検索ボックスで",
+   "summary": "Microsoft Edgeの新しいタブページが新しくなり、検索・チャット・Webの探索を、1つの検索ボックスから始められます。Copilotのおすすめの操作や、仕事に関わる内容、ニュースも表示されます。",
+   "confidence": "公式ページ",
+   "japan": "ページに日本での提供の記載は見つかりませんでした(英語のページで確認)。",
+   "links": [
+    {
+     "label": "Microsoft 365 Copilot のリリースノート(Microsoft Learn・英語)",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+    }
+   ],
+   "view": "調べものと、AIへの質問の入口が1つになるのが変化です。「まず検索」か「まずAIに聞く」かを選ばずに、始められる形になります。比べられる他社の情報は、今回は確認できていません。"
+  },
+  {
+   "id": "openai-dots",
+   "role": "代わりに動く",
+   "service": "ChatGPT / OpenAI",
+   "title": "OpenAIの「dots」: 専用のクラウドPCで、会話の合間も作業を進めるAI(9/29)",
+   "summary": "OpenAI公式によると、dots(ドッツ)はChatGPTの中で使える「つねに動いているエージェント(代わりに動くAI)」です。専用のクラウド上のコンピューター(クラウドPC)とブラウザを持ち、つないだアプリを使って、あなたが席を外している間も作業を進めます。つなげるアプリは4,000以上と書かれています。ChatGPT・Slack・Teamsから話しかけられます。アカウントに影響する操作は、確認(承認)が入る仕組みで、パスワードの変更などは本人が行います。条件として、公式の紹介ページでは、Pro と Business Premium の対象地域に順次提供とあります。ヘルプには、Enterprise などでは管理者の設定で使えるようになること、Pro は欧州経済領域・スイス・英国を除いて始まったことが書かれています。",
+   "confidence": "公式ページ",
+   "japan": "公式ページには「対象の地域」とあるだけで、日本が含まれるかは確認できていません。",
+   "links": [
+    {
+     "label": "Introducing dots(OpenAI)",
+     "url": "https://openai.com/index/introducing-dots/"
+    },
+    {
+     "label": "Getting started with your dot(OpenAI ヘルプ)",
+     "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+    },
+    {
+     "label": "Meta、パーソナルAIエージェント「Muse」を日本で提供開始(Meta)",
+     "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/"
+    }
+   ],
+   "view": "Meta の「Muse」の公式ページと比べると、「専用のクラウド上の環境で動き、大事な操作の前に本人の確認が入る」と書かれている点は同じです。違いは入口で、Muse は日本で10月23日に提供開始、基本機能は無料と書かれています。dots は Pro などの有料プランが対象で、日本での提供は確認できていません。"
+  },
+  {
+   "id": "xai-grok-bot",
+   "role": "代わりに動く",
+   "service": "Grok Bot(xAI)",
+   "title": "xAIの「Grok Bot」: 専用のクラウドPCを持つAIが24時間動く(ベータ)",
+   "summary": "xAI公式の紹介ページによると、Grok Bot(グロック・ボット)は、専用のコンピューターを持ち、人と同じようにツールやアプリの中で作業し、24時間動き続けるエージェントです。企業向けは、今後の提供に向けた順番待ち(ウェイトリスト)の受付とあります。発表は8月11日で、MacRumorsなどが報じています。",
+   "confidence": "公式ページ",
+   "japan": "公式ページの本文は一部しか読めておらず、日本での提供は確認できていません。",
+   "links": [
+    {
+     "label": "Introducing Grok Bot(xAI)",
+     "url": "https://x.ai/blog/introducing-grok-bot"
+    },
+    {
+     "label": "MacRumorsの報道",
+     "url": "https://macrumors.com/2026/08/11/grok-bot-macos-ios"
+    }
+   ]
+  },
+  {
+   "id": "manus-cloud-computer",
+   "role": "代わりに動く",
+   "service": "Manus",
+   "title": "Manusの「Cloud Computer」: 寝ている間も動かし続けられる、自分専用のクラウドPC(4/30)",
+   "summary": "Manus公式(日本語)によると、Cloud Computer はクラウド上の専用マシンで、ボットやPythonスクリプト、ソフトを24時間365日動かし続けられます。ファイルや設定が残るので、先週の続きから作業を再開できる、とも書かれています。公式ブログには、ManusがMetaに加わったという12月29日の記事もあります。無料プランがあることも、公式のツール紹介ページに書かれています。",
+   "confidence": "公式ページ",
+   "japan": "日本語の公式ページがありますが、日本での提供範囲を名指しした記載は確認できていません。",
+   "links": [
+    {
+     "label": "Cloud Computerのご紹介(Manus)",
+     "url": "https://manus.im/ja/blog/manus-cloud-computer"
+    },
+    {
+     "label": "Manus が Meta に加わり、イノベーションの次なる時代へ(Manus)",
+     "url": "https://manus.im/ja/blog/manus-joins-meta-for-next-era-of-innovation"
+    }
+   ]
+  },
+  {
+   "id": "openclaw",
+   "role": "代わりに動く",
+   "service": "OpenClaw",
+   "title": "OpenClaw: 自分のパソコンやサーバーで動かす、オープンソースのAIアシスタント",
+   "summary": "公式ページによると、OpenClawは自分のパソコン(Mac・Windows・Linux)で動かす、オープンソース(中身が公開され、誰でも確認できるソフト)のAIアシスタントです。WhatsAppやTelegramなどのチャットから頼めます。有料プランや提供元のクラウドはなく、AIモデルは自分で用意してつなぎます。公式の説明では、対象は開発者や使いこなせる人とされています。GitHubの説明には、初期設定では、メインの操作は自分のパソコン上でそのまま実行されると書かれています。使うときは、見せる範囲を絞る設定が大切です(AIと向き合うために)。",
+   "confidence": "公式ページ",
+   "japan": "提供地域の記載や日本語の案内の有無は、確認できていません。",
+   "links": [
+    {
+     "label": "OpenClaw(公式サイト)",
+     "url": "https://openclaw.ai/"
+    },
+    {
+     "label": "OpenClaw Docs(公式ドキュメント・英語)",
+     "url": "https://docs.openclaw.ai/"
+    },
+    {
+     "label": "openclaw/openclaw(GitHub)",
+     "url": "https://github.com/openclaw/openclaw"
+    }
+   ]
+  }
+ ],
+ "unconfirmed_single_source": [],
+ "unverified": [],
+ "promoted_from_watchlist": [
+  "tasks-in-gemini",
+  "gemini-task-automation-japan → gemini-android-multistep-japan"
+ ],
+ "fetch_limits": "openai.com・anthropic.com・claude.com・blog.google は検索で題名とURLしか返らず、本文を読めなかった。learn.microsoft.com・microsoft.com は今回、取得が許可リスト外で読めなかった(Ignite・Copilotのリリースノートは未確認)。gemini.google のリリースノートと support.google.com のヘルプは本文を読めた。Gemini 4 Hydrogen は Task 機能のリリースノートに名前が出るだけで、詳細は未確認。"
+}

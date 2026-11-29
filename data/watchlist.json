@@ -186,46 +186,6 @@
    "first_seen": "2026-11-15"
   },
   {
-   "id": "gemini-task-automation-japan",
-   "role": "代わりに動く",
-   "service": "Gemini",
-   "title": "Geminiのタスク自動化(食事注文・配車・予約の代行)の提供地域に日本が追加",
-   "summary": "「日本が追加された」と報じているのは個人運営のガジェットサイト1件のみ(リンクは載せません)。なお、Google公式には「複数ステップのタスクをGeminiに任せる」機能の英語ページと、日本語の11月Pixel Dropのページがありますが、本文は読めておらず、日本での提供開始は確認できていません。(2週目の確認でも、公式の本文では日本での提供開始は確認できませんでした。)",
-   "japan": "日本が含まれるかは、公式の本文では未確認です。",
-   "links": [
-    {
-     "label": "Let Gemini handle your multi-step daily tasks on Android(Google 公式ブログ・英語)",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks/"
-    },
-    {
-     "label": "11月のPixel Drop(Google 公式ブログ)",
-     "url": "https://blog.google/intl/ja-jp/products/devices-services/november-2026-pixel-drop/"
-    }
-   ],
-   "status": "待機(報道1件のみ)",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "tasks-in-gemini",
-   "role": "代わりに動く",
-   "service": "Gemini",
-   "title": "「Tasks in Gemini」: Geminiが手順をまたぐ作業を進める機能(旧「Gemini Spark」)。日本を含む6カ国で無料提供(11/19)",
-   "summary": "Google公式ブログに「How to use Tasks in Gemini for personal assistance」のページがあります。ITmedia NEWSは11月19日に、日本を含む6カ国で無料提供と報じています。公式ページの存在とタイトルは検索結果で確認できましたが、本文は読めておらず、詳細・日本での提供範囲は確認できていません。",
-   "japan": "公式本文では未確認です(報道には日本を含むとの記載)。",
-   "links": [
-    {
-     "label": "How to use Tasks in Gemini for personal assistance(Google 公式ブログ)",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
-    },
-    {
-     "label": "ITmedia NEWSの報道",
-     "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003319/"
-    }
-   ],
-   "status": "待機(公式ページの本文を確認できていない)",
-   "first_seen": "2026-11-23"
-  },
-  {
    "id": "gemini-4-neon",
    "role": "調べる",
    "service": "Gemini",
@@ -260,6 +220,22 @@
    ],
    "status": "待機(公式ページの本文を確認できていない)",
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "google-search-personal-intelligence-apps",
+   "role": "調べる",
+   "service": "Google 検索(AI モード)",
+   "title": "Google 検索の AI モードに、Google Wallet などのアプリをつないで、自分向けの答えを出す(11/23ごろ)",
+   "summary": "Google 公式ブログに「Tailored Google Search with Personal Intelligence apps」のページがあります。日本語のニュースまとめでは、Google Wallet をつなぐと、カードの特典や予算の提案が出る(読み取りのみ)と紹介されていました。公式ページの存在とタイトルは検索結果で確認できましたが、本文は読めておらず、詳細・日本での提供範囲は確認できていません。",
+   "japan": "確認できていません。",
+   "links": [
+    {
+     "label": "Tailored Google Search with Personal Intelligence apps(Google 公式ブログ・英語)",
+     "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    }
+   ],
+   "status": "待機(公式ページの本文を確認できていない)",
+   "first_seen": "2026-11-30"
   }
  ]
 }
