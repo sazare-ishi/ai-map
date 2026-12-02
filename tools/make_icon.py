@@ -18,13 +18,12 @@ def master():
     f=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf',470)
     tw=d.textlength('AI',font=f); bb=d.textbbox((0,0),'AI',font=f)
     d.text(((N-tw)/2-bb[0],120-bb[1]),'AI',font=f,fill=INK)
-    # 5本のアンダーライン(5分類の色)
-    m=150; gap=22; w=(N-2*m-4*gap)/5; top=600; h=44
+    # サイトの名前(さいしょの一歩)。5本の色の帯の全体の幅を、この文字の幅にそろえる
+    g=jp(122); t=Image.new('L',(N,300),0); ImageDraw.Draw(t).text((20,20),WORD,font=g,fill=255); ib=t.getbbox(); bb=(ib[0]-20,ib[1]-20,ib[2]-20,ib[3]-20); tw=bb[2]-bb[0]
+    x0=(N-tw)/2; d.text((x0-bb[0],740-bb[1]),WORD,font=g,fill=INK)
+    gap=22; w=(tw-4*gap)/5; top=600; h=44
     for i,c in enumerate(COL):
-        x0=m+i*(w+gap); d.rectangle([x0,top,x0+w,top+h],fill=c)
-    # サイトの名前(さいしょの一歩)
-    g=jp(138); tw=d.textlength(WORD,font=g); bb=d.textbbox((0,0),WORD,font=g)
-    d.text(((N-tw)/2-bb[0],740-bb[1]),WORD,font=g,fill=INK)
+        x=x0+i*(w+gap); d.rectangle([round(x),top,round(x+w),top+h],fill=c)
     return im
 if __name__=='__main__':
     im=master()
