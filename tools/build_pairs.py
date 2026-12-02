@@ -88,9 +88,9 @@ for f in glob.glob(os.path.join(ROOT,'link-*.html')): os.remove(f)
 def li(it): return '<a href="%s" style="color:#2d5f94;border-bottom:0.5px solid #9db9d9;text-decoration:none">%s</a>'%(it['file'],html.escape(it['name']))
 for it in info:
     t=html.escape(it['name'])
-    title='%s は連携できる? | 連携チェック | AIマップ はじめの一歩'%t
+    title='%s は連携できる? | 連携チェック | AIマップ さいしょの一歩'%t
     desc='%s がつながるかを、サービス側の公式ページに書かれていることで確認します。判定・条件・確認元の公式リンクつき。'%t
-    h=head.replace('<title>サービス図鑑 連携チェック | AIマップ はじめの一歩</title>','<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s%s">'%(title,html.escape(desc,quote=True),BASE,it['file']))
+    h=head.replace('<title>サービス図鑑 連携チェック | AIマップ さいしょの一歩</title>','<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s%s">'%(title,html.escape(desc,quote=True),BASE,it['file']))
     same=[x for x in info if x is not it and (x['ai']==it['ai'] or x['svc']==it['svc'])]
     rel=''.join('<div style="margin-top:6px">%s</div>'%li(x) for x in same)
     body=(wrap+'<div style="font-size:13px;line-height:1.7"><a href="zukan-link.html" style="color:#2d5f94;border-bottom:0.5px solid #9db9d9;text-decoration:none">← 連携チェックの一覧へ</a></div>'
