@@ -4,16 +4,27 @@ from PIL import Image, ImageDraw, ImageFont
 N=1024
 BG=(243,246,248); INK=(31,42,48)
 COL=[(91,143,201),(210,122,88),(63,157,134),(133,121,207),(193,154,59)]   # 調べる 作る 整理する 代わりに動く 判断
+WORD='はじめの一歩'   # サイトの名前(「AIマップ はじめの一歩」)と同じ言葉
+def jp(size):
+    # 日本語の字(Noto Sans CJK JP の Bold)。index はコレクション内の JP の番号を探す
+    for k in range(0,12):
+        try:
+            f=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc',size,index=k)
+            if 'JP' in ''.join(f.getname()): return f
+        except Exception: pass
+    return ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc',size)
 def master():
     im=Image.new('RGB',(N,N),BG); d=ImageDraw.Draw(im)
-    f=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf',560)
+    f=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf',470)
     tw=d.textlength('AI',font=f); bb=d.textbbox((0,0),'AI',font=f)
-    x=(N-tw)/2-bb[0]; y=190-bb[1]
-    d.text((x,y),'AI',font=f,fill=INK)
+    d.text(((N-tw)/2-bb[0],120-bb[1]),'AI',font=f,fill=INK)
     # 5本のアンダーライン(5分類の色)
-    m=150; gap=22; w=(N-2*m-4*gap)/5; top=760; h=46
+    m=150; gap=22; w=(N-2*m-4*gap)/5; top=600; h=44
     for i,c in enumerate(COL):
         x0=m+i*(w+gap); d.rectangle([x0,top,x0+w,top+h],fill=c)
+    # サイトの名前(はじめの一歩)
+    g=jp(138); tw=d.textlength(WORD,font=g); bb=d.textbbox((0,0),WORD,font=g)
+    d.text(((N-tw)/2-bb[0],740-bb[1]),WORD,font=g,fill=INK)
     return im
 if __name__=='__main__':
     im=master()
