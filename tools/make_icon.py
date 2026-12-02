@@ -1,0 +1,23 @@
+# サイトのアイコン(iPhoneのホーム画面用 ほか)を作る。5分類の色(アンダーライン)をそのまま使う。
+# 実行: python3 tools/make_icon.py  → docs/apple-touch-icon.png ほか
+from PIL import Image, ImageDraw, ImageFont
+N=1024
+BG=(243,246,248); INK=(31,42,48)
+COL=[(91,143,201),(210,122,88),(63,157,134),(133,121,207),(193,154,59)]   # 調べる 作る 整理する 代わりに動く 判断
+def master():
+    im=Image.new('RGB',(N,N),BG); d=ImageDraw.Draw(im)
+    f=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf',560)
+    tw=d.textlength('AI',font=f); bb=d.textbbox((0,0),'AI',font=f)
+    x=(N-tw)/2-bb[0]; y=190-bb[1]
+    d.text((x,y),'AI',font=f,fill=INK)
+    # 5本のアンダーライン(5分類の色)
+    m=150; gap=22; w=(N-2*m-4*gap)/5; top=760; h=46
+    for i,c in enumerate(COL):
+        x0=m+i*(w+gap); d.rectangle([x0,top,x0+w,top+h],fill=c)
+    return im
+if __name__=='__main__':
+    im=master()
+    for name,s in (('apple-touch-icon.png',180),('icon-192.png',192),('icon-512.png',512),('favicon-32.png',32)):
+        im.resize((s,s),Image.LANCZOS).save('docs/'+name,optimize=True)
+    im.resize((64,64),Image.LANCZOS).save('docs/favicon.ico',sizes=[(16,16),(32,32),(48,48)])
+    print('ok')
