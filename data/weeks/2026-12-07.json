@@ -1,0 +1,11 @@
+{
+ "week": "2026-12-07",
+ "period": "2026-11-30〜2026-12-07",
+ "headline": "今週は、公式ページの本文で新たに確認できた動きはありませんでした。動向ページは更新していません。",
+ "headline_changed": false,
+ "items": [],
+ "unconfirmed_single_source": [],
+ "unverified": [],
+ "promoted_from_watchlist": [],
+ "fetch_limits": "openai.com・help.openai.com・anthropic.com・claude.com・support.claude.com・blog.google・gemini.google は検索で題名とURLしか返らず、本文を読めなかった。learn.microsoft.com も同様。待機リスト13件(うち古い順に11/15登録の9件は4週目に入った)は、本文を確認できず据え置き。『これから変わること』は、ChatGPTの12/11の2件とGeminiのGem移行12/17が引き続き未実施で、新規追加なし。"
+}
