@@ -1,0 +1,310 @@
+{
+  "week": "2026-12-14",
+  "period": "2026-12-07〜2026-12-14",
+  "headline": "公式ページの本文が読めて、新しい動きと待機リスト全13件を掲載しました。",
+  "headline_changed": false,
+  "items": [
+    {
+      "id": "claude-duet-ga",
+      "role": "代わりに動く",
+      "service": "Claude",
+      "title": "Claude Duet が、順番待ちなしで使えるように。先回りして手伝うAI(12/10)",
+      "summary": "Claude Duet は、メールやカレンダーなど、つないだツールの様子を見て、自分から手伝うエージェント(代わりに動くAI)です。研究プレビュー(お試し公開)が終わり、順番待ちがなくなりました。Pro・Max・Ultra・Team の各プランで、iOS・Android・Mac・Webから使えます。\nメールの送信や購入など、大事な操作の前には確認が入ります。ただし、予定を決めて実行する作業では、毎回は先に聞かないと書かれています。Team プランは12月17日から有効になります(管理者は早めることも、切ったままにすることもできます)。",
+      "confidence": "公式ページ",
+      "japan": "欧州経済領域・英国・スイスでは使えないと書かれています。日本を名指しした記載は、確認できていません。",
+      "links": [
+        {
+          "label": "Claude Duet is out of research preview(Claude・英語)",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      ],
+      "view": "頼まれる前に動くタイプなので、何をつなぐか、どの作業を予定で任せるかを、最初に自分で決めておくことが大事になりそうです。"
+    },
+    {
+      "id": "claude-dispatch-retired",
+      "role": "代わりに動く",
+      "service": "Claude Cowork",
+      "title": "Claude Cowork の「Dispatch」は終了。残したいデータは早めに保存(12/11)",
+      "summary": "スマホなどからパソコン上の Claude に作業を頼む「Dispatch」が、全員向けに終了しました。メッセージは送れなくなり、Dispatch で作った予定の作業も、パソコンで動かなくなります。\nデータは、Claude Desktop の「設定」→「Desktop app」から保存できます。保存の選択肢は、終了の通知が出てから少なくとも30日間残ると書かれています。代わりの方法として、クラウドで動く Cowork などが案内されています。",
+      "confidence": "公式ページ",
+      "japan": "国による違いの記載は、見つかりませんでした。",
+      "links": [
+        {
+          "label": "Dispatch in Claude Cowork is now retired(Claude・英語)",
+          "url": "https://claude.com/changelog/dispatch-is-now-retired"
+        },
+        {
+          "label": "What happened to Dispatch in Claude Cowork(Claude ヘルプ・英語)",
+          "url": "https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-gpt-6-3-astra",
+      "role": "調べる",
+      "service": "ChatGPT",
+      "title": "ChatGPTの新しいモデル「GPT-6.3 Astra」。音声や動画の理解にも対応(12/11)",
+      "summary": "OpenAI公式によると、GPT-6.3 Astra が、ChatGPT と Codex(プログラミング用の機能)で、Plus・Pro・Business・Edu・Enterprise の利用者に順次提供されます。音声と動画の内容を理解できるようになったと書かれています。無料プランは、対象に書かれていません。\nあわせて、少し前に出た「GPT-6.1 Terra」は、Plus・Pro・Enterprise・Edu の利用者が、ChatGPT Work と Codex で使えると案内されています。",
+      "confidence": "公式ページ",
+      "japan": "日本を名指しした記載は、確認できていません。",
+      "links": [
+        {
+          "label": "Introducing GPT-6.3 Astra(OpenAI・英語)",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Introducing GPT-6.1 Terra(OpenAI・英語)",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-connected-apps",
+      "role": "代わりに動く",
+      "service": "Gemini",
+      "title": "Geminiにつなげるアプリが増え、70以上に(12/10)",
+      "summary": "Google公式ブログによると、Gemini の「接続アプリ」(Gemini から呼び出して使える外部サービス)が70を超えました。例として、ToDoの Any.do、ドメインやサイトの GoDaddy、瞑想の Calm などが挙げられています。\n使うときは、Gemini の設定でつなぐか、会話で「@」とアプリ名を入力します。Apple のヘルスケアとの連携は「近日」と書かれています。",
+      "confidence": "公式ページ",
+      "japan": "国・言語・プランの条件は、この記事には書かれていません。",
+      "links": [
+        {
+          "label": "Hand off more to-dos with new connected apps in Gemini(Google 公式ブログ・英語)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "role": "作る",
+      "service": "Gemini",
+      "title": "Geminiの画像づくりが新しく。自分の作風を登録して呼び出せる(12/8)",
+      "summary": "Google公式ブログによると、画像生成の「Nano Banana 3」が Gemini に入りました。好みの作風を登録して「@作風の名前」で呼び出せるほか、画像の中の一部だけの編集、背景の透明化、テンプレート集が加わりました。\n18歳以上の利用者が対象です。一度に作れる枚数は4枚まで(Google AI Pro・Ultra は10枚まで)で、上限はプランで変わります。",
+      "confidence": "公式ページ",
+      "japan": "日本や日本語についての記載は、この記事にはありません。",
+      "links": [
+        {
+          "label": "Introducing Nano Banana 3 and a fresh new image experience in Gemini(Google 公式ブログ・英語)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        }
+      ],
+      "view": "お店のチラシや投稿画像で、見た目の雰囲気をそろえたいときに役立ちそうです。"
+    },
+    {
+      "id": "gemini-4-live",
+      "role": "調べる",
+      "service": "Gemini / Google 翻訳",
+      "title": "声で話しかける「Gemini 4 Live」と、70以上の言語の同時翻訳(12/2)",
+      "summary": "音声でやりとりする「Gemini 4 Live」が、Gemini アプリで使えるようになり、返事が始まるまでの時間が短くなったと書かれています。\n「Gemini 4 Live Translate」は70以上の言語に対応し、Google 翻訳アプリ(Android・iOS)では世界で使えると案内されています。",
+      "confidence": "公式ページ",
+      "japan": "翻訳アプリは「世界で」と書かれています。日本や日本語を名指しした記載は、本文では確認できていません。",
+      "links": [
+        {
+          "label": "Introducing Gemini 4 Live and Gemini 4 Live Translate(Google 公式ブログ・英語)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ]
+    },
+    {
+      "id": "claude-meetings",
+      "role": "整理する",
+      "service": "Claude",
+      "title": "Claude がビデオ会議に参加して、メモや資料づくりを手伝う「Claude Meetings」(ベータ・11/12)",
+      "summary": "Claude が参加者の一人としてビデオ会議に入り、メモを取り、質問に答え、文書やホワイトボードを作ります。今は Google Meet に対応しています。\n対象は Team と Enterprise のプランで、個人向けプランは書かれていません。音声は保存せず、文字起こし・要約・画面の説明を保存すると書かれています。",
+      "confidence": "公式ページ",
+      "japan": "日本や日本語についての記載は、確認できていません。",
+      "links": [
+        {
+          "label": "Introducing Claude Meetings, now in beta(Claude・英語)",
+          "url": "https://claude.com/resources/articles/claude-meetings"
+        }
+      ]
+    },
+    {
+      "id": "claude-sheets-whiteboards",
+      "role": "整理する",
+      "service": "Claude",
+      "title": "Claude の中で、表計算とホワイトボードを一緒に編集できる(ベータ・11/10)",
+      "summary": "「Claude Sheets」(表計算)と「Claude Whiteboards」(共有の書き込みボード)が、Claude の有料プランで使えるようになりました(ベータ=試験提供)。表は CSV や Excel から取り込め、Excel 形式や CSV で書き出せます。\nヘルプによると、表にはマクロ(自動処理)がなく、PDFでの書き出しもできません。ホワイトボードの音声入力は、日本語にも対応しています。",
+      "confidence": "公式ページ",
+      "japan": "ホワイトボードの音声入力の対応言語に、日本語が書かれています。提供国の一覧は確認できていません。",
+      "links": [
+        {
+          "label": "Claude Whiteboards, Claude Sheets, and Claude Data(Claude・英語)",
+          "url": "https://claude.com/resources/articles/sheets-whiteboards-data"
+        },
+        {
+          "label": "Get started with Claude Sheets(Claude ヘルプ・英語)",
+          "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+        },
+        {
+          "label": "Get started with Claude Whiteboards(Claude ヘルプ・英語)",
+          "url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+        }
+      ]
+    },
+    {
+      "id": "claude-fable-5-2",
+      "role": "調べる",
+      "service": "Claude",
+      "title": "Claude の新モデル「Fable 5.2」。難しい仕事向け(11/9)",
+      "summary": "Anthropic公式によると、Claude Fable 5.2 は、前の版より出力が最大30%速くなりました。同じ土台の Mythos 5.2 は、申し込んだ組織などに限られます。\n公式は、ふだん使いには Claude Opus 5.5 から始め、Fable は特に難しい仕事に、という使い分けを勧めています。",
+      "confidence": "公式ページ",
+      "japan": "日本についての記載は、確認できていません。",
+      "links": [
+        {
+          "label": "Introducing Claude Fable 5.2 and Claude Mythos 5.2(Anthropic・英語)",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-images-2-6",
+      "role": "作る",
+      "service": "ChatGPT",
+      "title": "ChatGPTの画像づくりが速くなり、GIFも作れる「Images 2.6」(11/4)",
+      "summary": "OpenAI公式によると、画像生成が前より50%速くなり、GIF(短い動く画像)の作成が加わりました。ChatGPT と Codex の、すべてのプランで使えると書かれています。回数の上限はプランによって違うので、画面で確認してください。",
+      "confidence": "公式ページ",
+      "japan": "「世界中で」提供と書かれていますが、日本を名指しした記載は確認できていません。",
+      "links": [
+        {
+          "label": "Introducing Images 2.6(OpenAI・英語)",
+          "url": "https://openai.com/index/introducing-images-2-6/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-models",
+      "role": "調べる",
+      "service": "Gemini",
+      "title": "Gemini 4 の新モデルが3つ。無料の人にも届くのは「Hydrogen」(11月)",
+      "summary": "Google公式ブログで、11月に「Gemini 4」の新モデルが続けて発表されました。「Hydrogen」は速さを重視したモデルで、無料の Gemini アプリでも、モデルの自動選択を通して使われます。\n「Neon」は Google AI Pro・Ultra の利用者向けです。「Carbon」は時間のかかる難しい作業向けで、アプリでは Google AI Ultra の利用者に順次提供されます。",
+      "confidence": "公式ページ",
+      "japan": "Hydrogen は「世界で順次」と書かれています。Carbon は日本語の公式ブログがありますが、日本を名指しした提供の記載は確認できていません。",
+      "links": [
+        {
+          "label": "Gemini 4 Carbon の提供を開始(Google 公式ブログ)",
+          "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-carbon/"
+        },
+        {
+          "label": "Introducing Gemini 4 Neon(Google 公式ブログ・英語)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "Introducing Gemini 4 Hydrogen for Agentic Workflows(Google 公式ブログ・英語)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        }
+      ]
+    },
+    {
+      "id": "google-search-personal-intelligence",
+      "role": "調べる",
+      "service": "Google 検索(AI モード)",
+      "title": "Google検索のAIモードに Google Wallet をつないで、自分向けの答えを出す(11/23)",
+      "summary": "Google公式ブログによると、検索の AI モードに Google Wallet などをつなぐ機能が、順次始まっています。つなぐかどうかは自分で選べ、いつでも切れます。\nWallet の情報は読み取るだけで、AI がお金を動かしたり管理したりはできないと書かれています。Google ドライブなどは、数週間のうちに対応する予定です。",
+      "confidence": "公式ページ",
+      "japan": "この記事には、使える国が書かれていません。日本で使えるかは確認できていません。",
+      "links": [
+        {
+          "label": "Tailored Google Search with Personal Intelligence apps(Google 公式ブログ・英語)",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+        }
+      ]
+    },
+    {
+      "id": "copilot-ignite-2026",
+      "role": "整理する",
+      "service": "Microsoft Copilot",
+      "title": "Copilot がチャット・作業代行・Office を1つの場所に(11/17)",
+      "summary": "Microsoft公式ブログによると、チャットと Cowork(代わりに作業する機能)をまとめた「Home」と、Copilot の中で Office を使う機能が、一般提供になりました。\n予定をまとめる「Today」は非公開の試験中、自分で動き続ける「Autopilot」は早期利用プログラム(Frontier)の顧客から順次です。おもに仕事向け(組織向け)の発表です。",
+      "confidence": "公式ページ",
+      "japan": "日本についての記載は、確認できていません。",
+      "links": [
+        {
+          "label": "Copilot at Microsoft Ignite(Microsoft Copilot Blog・英語)",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+        }
+      ]
+    },
+    {
+      "id": "businesses-in-chatgpt",
+      "role": "代わりに動く",
+      "service": "ChatGPT",
+      "title": "ChatGPTで自分の事業の情報を管理できる「Businesses in ChatGPT」(ベータ・11/10、12/7更新)",
+      "summary": "OpenAI公式によると、事業者が ChatGPT 上の自分の事業を登録して、情報を管理し、見られ方を確認できる仕組みです。\n11月19日の追記では、米国外のネット通販・オンラインサービスの事業者も、登録と自社のエージェント(お客様に応対するAI)の公開ができるとあります。一方、本文には、エージェントは米国の対象事業者向けという記載もあり、食い違っています。",
+      "confidence": "公式ページ",
+      "japan": "日本を名指しした記載は、確認できていません。使えるかは、登録の画面で確認してください。",
+      "links": [
+        {
+          "label": "Introducing Businesses in ChatGPT(OpenAI・英語)",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+        }
+      ],
+      "view": "ネットでお店を出している人は、ChatGPT で自分の店がどう紹介されるかに、手を入れられる入口になりそうです。"
+    },
+    {
+      "id": "android-drop-december-2026",
+      "role": "作る",
+      "service": "Google / Android",
+      "title": "Androidの12月の更新。Googleフォトの動画づくりが世界で使えるように(12/1)",
+      "summary": "Google公式ブログによると、Googleフォトの動画づくり機能が、世界で使えるようになりました。家族で予定などを共有する「Family Hub」も世界で提供されます。\n端末を近づけて写真などを送る「Tap to share」は、Pixel 以外の一部の機種にも広がります。機能ごとに、対応する機種や国が違います。",
+      "confidence": "公式ページ",
+      "japan": "上の2つは「世界で」と書かれています。そのほかの機能は、日本で使えるかを確認できていません。",
+      "links": [
+        {
+          "label": "December Android Drop(Google 公式ブログ・英語)",
+          "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "openai-dots",
+      "role": "代わりに動く",
+      "service": "ChatGPT / OpenAI",
+      "title": "OpenAIの「dots」が Plus でも使えるように。会話の合間も作業を進めるAI(12/2)",
+      "summary": "OpenAI公式によると、dots(ドッツ)は ChatGPT の中で使える「つねに動いているエージェント(代わりに動くAI)」です。専用のクラウド上のコンピューターを持ち、つないだアプリを使って、席を外している間も作業を進めます。\n12月2日の発表で、Plus・Pro・Business の各プランで、世界的に使えるようになったと書かれています。ChatGPT や Slack から話しかけられます。ヘルプの一部には、Pro から順次という以前の案内が残っています。\n支払いを任せる「ChatGPT Wallet」も始まりましたが、米国の Plus・Pro 向けと案内されています。買い物のたびに本人の承認が必要で、AIにカード番号は渡らないと書かれています。",
+      "confidence": "公式ページ",
+      "japan": "発表には「世界的に」とありますが、日本を名指しした記載は確認できていません。Wallet は米国向けです。",
+      "links": [
+        {
+          "label": "Bringing dots to more people in ChatGPT(OpenAI・英語)",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "label": "Getting started with your dot(OpenAI ヘルプ・英語)",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+        },
+        {
+          "label": "Introducing ChatGPT Wallet(OpenAI・英語)",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/"
+        },
+        {
+          "label": "Meta、パーソナルAIエージェント「Muse」を日本で提供開始(Meta)",
+          "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/"
+        }
+      ],
+      "view": "Meta の「Muse」の公式ページと比べると、大事な操作の前に本人の確認が入る点は同じです。違いは、Muse が日本で提供開始・基本機能は無料と書かれているのに対し、dots は有料プランが対象で、日本を名指しした記載がないことです。"
+    }
+  ],
+  "unconfirmed_single_source": [],
+  "unverified": [
+    "ChatGPTのリリースノート(help.openai.com)は取得できず、12/11のカスタムGPT・旧音声の終了が実施されたかは未確認。",
+    "Claudeの変更履歴の12/1〜12/7分、GeminiのリリースノートのNov 17より後の記載は確認できていない。",
+    "2-3: Anthropicの利用ポリシー更新(12/8、暗号解読の研究への利用を禁止)は、個人や小さなお店の仕事への影響がほぼないため掲載していない。官公庁の新しいAI向け注意喚起は見つけられなかった。"
+  ],
+  "promoted_from_watchlist": [
+    "chatgpt-wallet",
+    "gemini-4-hydrogen",
+    "claude-meetings",
+    "claude-fable-mythos-5-2",
+    "businesses-in-chatgpt",
+    "claude-sheets-whiteboards",
+    "chatgpt-images-2-6",
+    "gemini-4-carbon",
+    "gpt-6-1-terra",
+    "gemini-4-neon",
+    "copilot-ignite-2026",
+    "google-search-personal-intelligence-apps",
+    "android-drop-december-2026"
+  ],
+  "fetch_limits": "ドメイン指定の検索は題名とURLしか返らないため、検索に出た公式ページを取得して本文を確認した。help.openai.com の一部は取得できなかった。"
+}
