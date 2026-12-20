@@ -1,0 +1,83 @@
+{
+ "week": "2026-12-21",
+ "period": "2026-12-14〜2026-12-21",
+ "headline": "ChatGPT の「画面を見て操作する」Skydive と、カメラを見せて話せる音声が出ました。",
+ "headline_changed": false,
+ "unconfirmed_single_source": [],
+ "unverified": [
+  "ChatGPTのリリースノート(help.openai.com)は取得できず、12/11のカスタムGPT・旧音声の終了の実施は未確認(音声は12/18の公式発表に「Advanced Voice は今月のはじめに終了」とあり)。",
+  "Gemini・Copilot は、12/14〜12/21付けの新しい発表を公式ページで見つけられなかった(Geminiのサポートページの保存版は古く、Copilotブログの保存版は12/20時点)。",
+  "ChatGPT の「新しいデスクトップアプリへの移行」ページ(Classic の終了日)は取得できず、上げていない。",
+  "2-3: 官公庁・提供元の新しい注意点・規約変更は、今週は見つけられなかった。"
+ ],
+ "promoted_from_watchlist": [],
+ "fetch_limits": "公式ページは取得用のエージェントで本文を読んだ。help.openai.com の一部は取得できなかった。",
+ "items": [
+  {
+   "id": "chatgpt-skydive",
+   "role": "代わりに動く",
+   "service": "ChatGPT",
+   "title": "ChatGPT が画面を見て、パソコンを操作してくれる「Skydive」(12/14、12/18にWindowsにも)",
+   "summary": "OpenAI公式によると、Skydive(スカイダイブ)は、ChatGPT があなたの画面を見ながら、クリックや入力をして、パソコンの操作を代わりに進める機能です。声か文字で頼み、見守りながら途中で指示を変えられます。ChatGPT のデスクトップアプリの左下のアイコンから始めます。\n止めたいときは、画面上の停止ボタンか、Escキーを2回押します。マウスを動かせば、すぐ自分で操作に戻れます。メッセージの送信やファイルの完全な削除などの前には、確認のために数秒止まると書かれています。画面の映像・動画・マイクの音声は保存しないとされています。\n最初は Mac で、Pro と Business Premium の利用者に出ました。12月18日に Windows のアプリにも広がったと追記されています。使える時間は、プランごとに週あたりの上限があります(Pro 100 は5時間、Business Premium は5時間など。ChatGPT と Codex の上限と合算)。",
+   "confidence": "公式ページ",
+   "japan": "欧州経済領域・スイス・英国の Pro 利用者は、最初の提供に入っていません(Business Premium は世界で対象)。日本を名指しした記載は、確認できていません。",
+   "links": [
+    {
+     "label": "Meet Skydive(OpenAI・英語)",
+     "url": "https://openai.com/index/meet-skydive/"
+    }
+   ],
+   "view": "画面ぜんぶが見える仕組みなので、使うときは、見せたくない画面やメッセージを開いたままにしないのが、最初の用心になりそうです。"
+  },
+  {
+   "id": "chatgpt-gpt-live-1-2",
+   "role": "調べる",
+   "service": "ChatGPT",
+   "title": "ChatGPT の音声会話で、カメラや画面を見せながら話せる(12/18)",
+   "summary": "OpenAI公式によると、新しい音声モデル「GPT-Live-1.2」が、聞く・話す・見るを同時にこなします。ChatGPT で音声会話を始め、右上のビデオのアイコンを押すと、カメラの映像を見せながら話せます。スマホの画面は、音声会話中の「+」メニューの「Share screen」で見せられます。\n例として、手順の案内や、看板・メニューの翻訳などが挙げられています。カメラは、ライブ動画をオンにしたときだけ動くと書かれています。Plus・Pro・Business・Enterprise では、このモデルが音声の標準になります。無料と Go の人は、別の「Quip」が標準です。ライブ動画と画面共有は、iOS・Android の Plus・Pro・Business・Enterprise が対象で、無料・Go は書かれていません。\n公式は、小さな文字の読み違いや、やっていない手順を「やった」と言ってしまうことがある、と限界も書いています。",
+   "confidence": "公式ページ",
+   "japan": "国や言語による違いの記載は、確認できていません。",
+   "links": [
+    {
+     "label": "Introducing GPT-Live-1.2 with full-duplex video(OpenAI・英語)",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ],
+   "view": "手元のものを見せながら聞けるので、文字で説明しにくい困りごとを相談するときに、使い方の幅が広がりそうです。答えは自分の目でも確かめる前提で使うのがよさそうです。"
+  },
+  {
+   "id": "claude-sheets-ga",
+   "role": "整理する",
+   "service": "Claude",
+   "title": "Claude の表計算「Claude Sheets」が、ベータを終えて正式版に(12/17)",
+   "summary": "Claude公式の変更履歴によると、チャットで頼むと、タブや数式つきの表計算(家計簿・管理表・シミュレーションなど)が作れて、あとから Claude と一緒に編集できます。コネクタ(外部サービスとのつなぎ)から表を埋めてボタンで更新する機能や、ピボットテーブル、フィルタービューも加わったと書かれています。\n無料プランを含む、すべてのプランに順次提供されます。Enterprise では、設定を選んでいない組織は、1月6日に自動でオンになると書かれています(年は記載なし)。",
+   "confidence": "公式ページ",
+   "japan": "国による違いの記載は、確認できていません。",
+   "links": [
+    {
+     "label": "Claude Sheets is now generally available(Claude・英語)",
+     "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+    },
+    {
+     "label": "Get started with Claude Sheets(Claude ヘルプ・英語)",
+     "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-marketing-plugin",
+   "role": "作る",
+   "service": "ChatGPT",
+   "title": "ChatGPT に、広告・メール・動画づくりを手伝う「Marketing」プラグインが登場(12/18)",
+   "summary": "OpenAI公式によると、Marketing プラグインは、ChatGPT を自分のマーケティング用ツールにつなぎ、ブランドの決まりごとや過去の販促を参考にして、キャンペーンの計画・制作・効果の確認を手伝います。メール・広告・動画の案も作れます。\nパートナーのツールとして、Dropbox・Notion・Canva・HubSpot などが挙げられています。使えるかどうかは、プラン・地域・ワークスペースの設定で変わると書かれていて、対象プランは確認できていません。",
+   "confidence": "公式ページ",
+   "japan": "対象プラン・地域は、本文に書かれていません(「プラン・地域・設定で異なる」とのみ)。",
+   "links": [
+    {
+     "label": "Market beyond your means(OpenAI・英語)",
+     "url": "https://openai.com/index/market-beyond-your-means/"
+    }
+   ]
+  }
+ ]
+}

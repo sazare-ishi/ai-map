@@ -48,6 +48,18 @@
           "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "service": "ChatGPT",
+      "title": "Intel Mac では、ChatGPT デスクトップアプリの公式サポートが終わる",
+      "text": "公式のヘルプによると、この日以降、Intel 搭載の Mac での ChatGPT デスクトップアプリ(と Codex)は公式サポートの対象外になります。すぐ使えなくなるわけではないが、動作や修正は保証されないと書かれています。Apple silicon の Mac への切り替えか、Web 版の利用が案内されています。",
+      "links": [
+        {
+          "label": "End of Intel Mac support for ChatGPT and Codex(OpenAI ヘルプ・英語)",
+          "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+        }
+      ]
     }
   ]
 }
